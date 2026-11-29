@@ -5,6 +5,7 @@ import SearchResults from "./pages/SearchResults";
 import ListingDetail from "./pages/ListingDetail";
 import AgentProfile from "./pages/AgentProfile";
 import MortgageCalculator from "./pages/MortgageCalculator";
+import Services from "./pages/Services";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/listing/:id" element={<ListingDetail />} />
           <Route path="/agents/:id" element={<AgentProfile />} />
           <Route path="/mortgage-calculator" element={<MortgageCalculator />} />
+          <Route path="/services" element={<Services />} />
         </Route>
       </Routes>
     </BrowserRouter>

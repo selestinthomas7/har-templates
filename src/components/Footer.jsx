@@ -25,6 +25,7 @@ export default function Footer() {
             <li><Link to="/search?listingType=rent" className="hover:text-white">Homes for Rent</Link></li>
             <li><Link to="/mortgage-calculator" className="hover:text-white">Mortgage Calculator</Link></li>
             <li><Link to="/agents/1" className="hover:text-white">Find an Agent</Link></li>
+            <li><Link to="/services" className="hover:text-white">Home Services</Link></li>
           </ul>
         </div>
 

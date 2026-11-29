@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import PropertySearchBar from "../components/PropertySearchBar";
 import ListingCard from "../components/ListingCard";
 import { listings, neighborhoods } from "../data/listings";
+import { getProvidersByCategory, serviceCategories } from "../data/services";
 
 const featured = listings.slice(0, 8);
 
@@ -78,6 +79,35 @@ export default function Home() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mb-6 flex items-end justify-between">
+          <div>
+            <h2 className="text-2xl font-bold text-slate-900">Home Services &amp; Experts</h2>
+            <p className="mt-1 text-sm text-slate-500">
+              Find trusted architects, contractors, plumbers, electricians, and more.
+            </p>
+          </div>
+          <Link to="/services" className="text-sm font-semibold text-brand-600 hover:text-brand-700">
+            View all services &rarr;
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {serviceCategories.map((category) => (
+            <Link
+              key={category.slug}
+              to={`/services?category=${category.slug}`}
+              className="flex flex-col items-center gap-2 rounded-xl bg-white p-4 text-center shadow-sm ring-1 ring-slate-200 transition hover:shadow-md"
+            >
+              <span className="text-3xl">{category.icon}</span>
+              <span className="text-sm font-semibold text-slate-900">{category.label}</span>
+              <span className="text-xs text-slate-500">
+                {getProvidersByCategory(category.slug).length} pros
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 

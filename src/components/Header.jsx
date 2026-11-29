@@ -7,6 +7,7 @@ const navLinks = [
   { to: "/search", label: "Search" },
   { to: "/mortgage-calculator", label: "Mortgage Calculator" },
   { to: "/agents/1", label: "Find an Agent" },
+  { to: "/services", label: "Home Services" },
 ];
 
 export default function Header() {
