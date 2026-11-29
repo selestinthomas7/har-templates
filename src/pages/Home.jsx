@@ -5,12 +5,26 @@ import { listings, neighborhoods } from "../data/listings";
 
 const featured = listings.slice(0, 8);
 
+const HERO_PHOTO =
+  "https://images.unsplash.com/photo-1555192881-efc55b7550f5?auto=format&fit=crop&w=1600&h=700&q=80";
+
+const NEIGHBORHOOD_PHOTOS = [
+  "1792630863328-1e9752b45e36",
+  "1770938474431-d1192cac9642",
+  "1763680694053-6e86cd08053e",
+  "1792630863628-94db82b91638",
+  "1758304480344-f8d0de5f4f25",
+  "1565402170291-8491f14678db",
+  "1785301839408-8969d2dcbe48",
+  "1785301839387-68227c0b7ae9",
+].map((id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=400&h=280&q=80`);
+
 export default function Home() {
   return (
     <div>
       <section
         className="relative bg-cover bg-center py-20 sm:py-28"
-        style={{ backgroundImage: "url('https://picsum.photos/seed/hero-skyline/1600/700')" }}
+        style={{ backgroundImage: `url('${HERO_PHOTO}')` }}
       >
         <div className="absolute inset-0 bg-slate-900/60" />
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
@@ -53,7 +67,7 @@ export default function Home() {
                 className="group relative overflow-hidden rounded-lg"
               >
                 <img
-                  src={`https://picsum.photos/seed/neighborhood${i}/400/280`}
+                  src={NEIGHBORHOOD_PHOTOS[i % NEIGHBORHOOD_PHOTOS.length]}
                   alt={name}
                   loading="lazy"
                   className="h-28 w-full object-cover transition duration-300 group-hover:scale-105 sm:h-32"
