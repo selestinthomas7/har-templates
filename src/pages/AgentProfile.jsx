@@ -20,6 +20,24 @@ export default function AgentProfile() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div className="mb-8">
+        <h1 className="text-xl font-bold text-slate-900">Find Agents Near You</h1>
+        <p className="mt-1 text-sm text-slate-500">
+          Browse the map to find agents serving your area in Kerala.
+        </p>
+        <div className="mt-4 overflow-hidden rounded-xl shadow-sm ring-1 ring-slate-200">
+          <iframe
+            title="Map of Kerala"
+            src="https://www.google.com/maps?q=Kerala,India&output=embed"
+            width="100%"
+            height="350"
+            style={{ border: 0 }}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+      </div>
+
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[320px_1fr]">
         <aside className="h-fit rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-slate-200 lg:sticky lg:top-20 lg:text-left">
           <img
