@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { getAgentById, getListingsByAgent } from "../data/listings";
 import ListingCard from "../components/ListingCard";
+import KeralaMap from "../components/KeralaMap";
 
 export default function AgentProfile() {
   const { id } = useParams();
@@ -23,18 +24,10 @@ export default function AgentProfile() {
       <div className="mb-8">
         <h1 className="text-xl font-bold text-slate-900">Find Agents Near You</h1>
         <p className="mt-1 text-sm text-slate-500">
-          Browse the map to find agents serving your area in Kerala.
+          Click a district to see how many agents serve that area in Kerala.
         </p>
-        <div className="mt-4 overflow-hidden rounded-xl shadow-sm ring-1 ring-slate-200">
-          <iframe
-            title="Map of Kerala"
-            src="https://www.google.com/maps?q=Kerala,India&output=embed"
-            width="100%"
-            height="350"
-            style={{ border: 0 }}
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
+        <div className="mt-4">
+          <KeralaMap />
         </div>
       </div>
 

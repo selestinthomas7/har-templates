@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import ListingCard from "../components/ListingCard";
+import ListingsMap from "../components/ListingsMap";
 import { listings, propertyTypes } from "../data/listings";
 
 const PAGE_SIZE = 9;
@@ -182,11 +183,7 @@ export default function SearchResults() {
         </aside>
 
         <div>
-          {showMap && (
-            <div className="mb-6 flex h-64 items-center justify-center rounded-xl bg-slate-200 text-sm font-medium text-slate-500 sm:h-80">
-              Map view placeholder
-            </div>
-          )}
+          {showMap && <ListingsMap listings={filtered} />}
 
           {pageItems.length === 0 ? (
             <div className="rounded-xl bg-white p-12 text-center text-slate-500 shadow-sm ring-1 ring-slate-200">
