@@ -8,9 +8,9 @@ export default function Footer() {
         <div className="col-span-2 md:col-span-1">
           <div className="mb-3 flex items-center gap-2">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-sm font-bold text-white">
-              N
+              T
             </span>
-            <span className="text-lg font-bold text-white">Nestwell Homes</span>
+            <span className="text-lg font-bold text-white">Triscap Assets</span>
           </div>
           <p className="text-sm text-slate-400">
             Find your next home with confidence. Search listings, connect with local agents,
@@ -54,7 +54,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
-        &copy; {new Date().getFullYear()} Nestwell Homes. This is a demo template with
+        &copy; {new Date().getFullYear()} Triscap Assets. This is a demo template with
         placeholder data for illustration purposes only.
       </div>
     </footer>

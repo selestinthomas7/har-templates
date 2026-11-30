@@ -18,10 +18,10 @@ export default function Header() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-2" onClick={() => setMenuOpen(false)}>
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-600 text-lg font-bold text-white">
-            N
+            T
           </span>
-          <span className="text-xl font-bold text-slate-900">Nestwell</span>
-          <span className="hidden text-xl font-light text-brand-600 sm:inline">Homes</span>
+          <span className="text-xl font-bold text-slate-900">Triscap</span>
+          <span className="hidden text-xl font-light text-brand-600 sm:inline">Assets</span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">

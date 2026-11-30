@@ -109,7 +109,7 @@ export const agents = Array.from({ length: 6 }).map((_, i) => {
     name: `${firstNames[i]} ${lastNames[i]}`,
     title: "Licensed Real Estate Agent",
     phone: `(713) 555-01${10 + i}`,
-    email: `${firstNames[i].toLowerCase()}.${lastNames[i].toLowerCase()}@nestwellhomes.example`,
+    email: `${firstNames[i].toLowerCase()}.${lastNames[i].toLowerCase()}@triscapassets.example`,
     photo: unsplash(AGENT_PHOTOS[i], 300, 300),
     bio: `${firstNames[i]} has ${yearsExperience} years of experience helping buyers and sellers across the metro area, specializing in ${neighborhoods[(id * 2) % neighborhoods.length]} and surrounding communities.`,
     yearsExperience,
